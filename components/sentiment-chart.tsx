@@ -33,9 +33,9 @@ export function SentimentChart({
   ];
 
   const colors = {
-    Positive: "hsl(var(--chart-2))",
-    Negative: "hsl(var(--chart-1))",
-    Neutral: "hsl(var(--chart-3))",
+    Positive: "#10b981",
+    Negative: "#ef4444",
+    Neutral: "#9ca3af",
   };
 
   if (isLoading) {
