@@ -64,9 +64,9 @@ export function SentimentChart({
             <YAxis />
             <Tooltip />
             <Legend />
-            <Bar dataKey="Positive" stackId="a" fill={colors.Positive} />
-            <Bar dataKey="Negative" stackId="a" fill={colors.Negative} />
-            <Bar dataKey="Neutral" stackId="a" fill={colors.Neutral} />
+            <Bar dataKey="Positive" fill={colors.Positive} />
+            <Bar dataKey="Negative" fill={colors.Negative} />
+            <Bar dataKey="Neutral" fill={colors.Neutral} />
           </BarChart>
         </ResponsiveContainer>
       </CardContent>
